@@ -34,31 +34,37 @@
 
       <h2>2. Data Stored Locally on Your Device</h2>
       <ul>
-        <li>Game progress (current level, coins, gems, upgrades, unlocked cosmetics, daily challenge state, and audio/haptics/notification preferences) is stored locally on your device.</li>
-        <li>No user account, real name, password, or payment card details are collected or stored by Gate Drop.</li>
+        <li>Game progress (current level, coins, gems, upgrades, unlocked cosmetics, chosen player callsign, daily challenge state, and audio/haptics/notification preferences) is stored locally on your device.</li>
+        <li>No email address, real name, password, or payment card details are collected or stored by Gate Drop.</li>
       </ul>
 
-      <h2>3. Advertising (Google AdMob &amp; User Messaging Platform)</h2>
+      <h2>3. Global Leaderboards (Firebase Anonymous Auth &amp; Cloud Firestore)</h2>
+      <ul>
+        <li>When live leaderboard sync is enabled, Gate Drop uses <strong>Firebase Anonymous Authentication</strong> (an app-scoped anonymous identifier with no email or password) and <strong>Cloud Firestore</strong> to power Endless and Daily Gauntlet rankings.</li>
+        <li>Only your customizable callsign (defaulting to an anonymous tag such as <code>Dropper #1234</code>), high scores, prestige count, and anonymous user ID are uploaded. Do not enter personal contact details in your callsign.</li>
+      </ul>
+
+      <h2>4. Advertising (Google AdMob &amp; User Messaging Platform)</h2>
       <ul>
         <li>Gate Drop uses <strong>Google AdMob</strong> to display optional rewarded ads and limited interstitial ads.</li>
         <li>Where required by law (including EEA, UK, and applicable US state privacy laws), Google's User Messaging Platform (UMP) presents a consent prompt before requesting personalized ads. You can update your choice anytime via <strong>Settings &rarr; Privacy / Ad Consent</strong>.</li>
         <li>AdMob may process device identifiers (such as the Android Advertising ID), IP address, and ad interaction diagnostics as described in <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google's Privacy Policy</a>.</li>
       </ul>
 
-      <h2>4. In-App Purchases (Google Play Billing &amp; Receipt Verification)</h2>
+      <h2>5. In-App Purchases (Google Play Billing &amp; Receipt Verification)</h2>
       <ul>
-        <li>All purchases are processed directly by <strong>Google Play</strong>. SARIV Labs never sees or stores payment card or billing details.</li>
+        <li>Where in-app purchases are enabled, all purchases are processed directly by <strong>Google Play</strong>. SARIV Labs never sees or stores payment card or billing details.</li>
         <li>When you make a purchase, a non-sensitive purchase token, product ID, and an app-scoped device identifier are sent over HTTPS to our verification backend (Firebase Cloud Functions / Google Cloud) solely to validate receipt authenticity via the Google Play Developer API and prevent duplicate grants.</li>
       </ul>
 
-      <h2>5. Local Notifications</h2>
+      <h2>6. Local Notifications</h2>
       <p>Daily reward notifications are opt-in only and are scheduled locally on your device. No remote push tokens are collected or transmitted.</p>
 
-      <h2>6. Children's Privacy</h2>
+      <h2>7. Children's Privacy</h2>
       <p>Gate Drop is intended for players aged 13 and older and is not directed at children under 13. We do not knowingly collect personal data from children under 13.</p>
 
-      <h2>7. Changes &amp; Contact</h2>
-      <p>We may update this Privacy Policy as features evolve. For privacy questions or data deletion requests, contact <a href="mailto:officialsariv@gmail.com">officialsariv@gmail.com</a>.</p>
+      <h2>8. Changes &amp; Contact</h2>
+      <p>We may update this Privacy Policy as features evolve. For privacy questions or data/leaderboard deletion requests, contact <a href="mailto:officialsariv@gmail.com">officialsariv@gmail.com</a>.</p>
     </article>
   </main>
 </body>
